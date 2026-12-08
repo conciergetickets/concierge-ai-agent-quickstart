@@ -23,7 +23,7 @@ It uses the Claude API's [MCP connector](https://platform.claude.com/docs/en/age
 - The response streams so long runs don't hit HTTP timeouts.
 - `fallbacks: "default"` means that if the model declines, the API reruns the request on a fallback model in the same call.
 
-The MCP key is sent to Anthropic for the connection. If you'd rather keep it on your machine, use `concierge-mcp` (the local MCP bridge) or the Tools client in `@conciergetickets/sdk` and define the tools yourself.
+The MCP key is sent to Anthropic for the connection. If you'd rather keep it on your machine, use `@conciergetickets/mcp` (the local MCP bridge) or the Tools client in `@conciergetickets/sdk` and define the tools yourself.
 
 ## Without the connector
 
